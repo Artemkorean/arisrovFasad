@@ -35,13 +35,19 @@ export const useBackgroundLoader = (defaultImage = '/images/homeImg.jpg') => {
         imagePath = '/images/backroundHomeImg.jpg'
         break
       case '/about':
-        imagePath = '/images/about-bg.jpg'
+        imagePath = '/images/aboutImage1.jpg'
         break
       case '/portfolio':
         imagePath = '/images/portfolio-bg.jpg'
         break
       case '/contacts':
         imagePath = '/images/contacts-bg.jpg'
+        break
+      case '/roofing':
+        imagePath = '/images/roofing1.jpg'
+        break
+      case '/facade':
+        imagePath = '/images/facade4.jpg'
         break
       default:
         imagePath = defaultImage

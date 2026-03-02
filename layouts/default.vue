@@ -1,5 +1,5 @@
 <template>
-  <div class="min-h-screen">
+  <div class="min-h-screen bg-gray-500">
     <Header />
     <main class="pt-16">
       <slot />

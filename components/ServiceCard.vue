@@ -15,10 +15,10 @@
       
       <!-- Название услуги -->
       <div class="p-6">
-        <h3 class="text-xl font-semibold text-gray-900 mb-2 group-hover:text-blue-600 transition-colors">
+        <h3 class="text-xl font-semibold text-gray-900 mb-2 group-hover:text-blue-600 transition-colors ">
           {{ title }}
         </h3>
-        <p class="text-gray-600">{{ description }}</p>
+        <p class="text-gray-600 ">{{ description }}</p>
       </div>
     </div>
   </NuxtLink>

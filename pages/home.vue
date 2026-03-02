@@ -6,10 +6,10 @@
           <div class="max-w-7xl mx-auto">
             <!-- Заголовок по центру с тенями -->
             <div class="flex flex-col items-center justify-center min-h-[60vh]">
-              <h1 class="text-4xl md:text-6xl font-bold text-white mb-6 text-center drop-shadow-2xl">
+              <h1 class="text-4xl md:text-6xl font-bold text-white mb-6  drop-shadow-2xl">
                 Добро пожаловать
               </h1>
-              <p class="text-xl md:text-2xl text-white max-w-3xl text-center drop-shadow-xl">
+              <p class="text-xl md:text-2xl font-bold text-white max-w-3xl  drop-shadow-xl">
                 Мы создаем уют и эстетику нашим клиентам
               </p>
             </div>
