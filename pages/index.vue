@@ -2,7 +2,7 @@
   <div class="min-h-screen relative overflow-hidden">
     <!-- Фоновое изображение -->
     <div 
-      class="absolute inset-0 bg-cover bg-center bg-no-repeat"
+      class="fixed inset-0 bg-cover bg-center bg-no-repeat"
       style="background-image: url('/images/backroundIndexImg.jpg');"
     >
       <div class="absolute inset-0 bg-black bg-opacity-40"></div>
@@ -12,11 +12,11 @@
     <div class="relative z-10 min-h-screen flex items-center justify-center px-4 font-satisfy">
       <div class="max-w-4xl mx-auto text-center text-white">
         <!-- Логотип -->
-        <div class="mb-8">
-          <div class="inline-flex items-center justify-center w-24 h-24 bg-white bg-opacity-20 rounded-full backdrop-blur-sm">
-            <span class="text-3xl font-bold">AF</span>
+        <!-- <div class="mb-8">
+          <div class="inline-flex items-center justify-center w-24 h-24 bg-transparent">
+            <img src="/icons/aristfasad.png" alt="logo" class="w-60 h-60 object text-white ">
           </div>
-        </div>
+        </div> -->
         
         <!-- Приветствие -->
         <!-- <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight font-caveat">

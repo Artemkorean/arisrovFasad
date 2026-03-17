@@ -1,7 +1,7 @@
 <template>
   <div class="relative min-h-screen">
     <!-- Фон для всей страницы -->
-    <div class="absolute inset-0" v-if="imageLoaded">
+    <div class="fixed inset-0" v-if="imageLoaded">
       <img 
         :src="currentBackground" 
         alt="Background facade"

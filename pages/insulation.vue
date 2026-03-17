@@ -183,19 +183,19 @@
 const currentIndex = ref(0)
 const slides = ref([
   {
-    image: '/images/insulating1.jpg',
+    image: '/images/insulation2.jpg',
     title: 'Утепление фасада'
   },
   {
-    image: '/images/insulating2.jpg',
+    image: '/images/insulation3.jpg',
     title: 'Минеральная вата'
   },
   {
-    image: '/images/insulating3.jpg',
+    image: '/images/insulation1.jpg',
     title: 'Термоизоляционные панели'
   },
   {
-    image: '/images/insulating4.jpg',
+    image: '/images/insulation5.jpg',
     title: 'Комплексное утепление'
   }
 ])
@@ -228,6 +228,6 @@ onUnmounted(() => {
 })
 
 definePageMeta({
-  layout: 'default'
+  layout: 'insulation'
 })
 </script>

@@ -11,7 +11,7 @@
         </div>
 
         <!-- Карточки услуг -->
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8 max-w-6xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8 max-w-6xl mx-auto ">
           <ServiceCard
             title="Кровельные работы"
             description="Монтаж, ремонт и замена кровли любых типов с гарантией качества."
@@ -34,8 +34,8 @@
           />
           
           <ServiceCard
-            title="Гидроизоляция"
-            description="Защита зданий от влаги и осадков современными материалами."
+            title="Пароизоляция"
+            description="Защита утеплителя от влаги и осадков современными материалами."
             image="/images/waterproofingService.jpg"
             link="/waterproofing"
           />

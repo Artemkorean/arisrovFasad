@@ -8,7 +8,6 @@
                 О компании
               </h1>
             </div>
-            
             <div class="prose prose-lg prose-invert max-w-none">
               <div class="bg-opacity-10 backdrop-blur-sm rounded-2xl p-8 md:p-12 border border-white border-opacity-20">
                 <p class="text-xl md:text-2xl text-gray-200 leading-relaxed mb-8 text-center italic">

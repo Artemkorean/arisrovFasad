@@ -8,7 +8,19 @@ export default defineNuxtConfig({
     '@nuxtjs/color-mode',
     // '@nuxtjs/icon'
   ],
-  
+  app: {
+    head: {
+      title: 'Aristov Fasad',
+      meta: [
+        { charset: 'utf-8' },
+        { name: 'viewport', content: 'width=device-width, initial-scale=1' },
+        { hid: 'description', name: 'description', content: 'Профессиональные фасадные и кровельные работы' }
+      ],
+      link: [
+        { rel: 'icon', type: 'image/x-icon', href: '/icons/aristfasad.png' }
+      ]
+    }
+  },
   googleFonts: {
     families: {
       'Roboto': [300, 400, 500, 700],

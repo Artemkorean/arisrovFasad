@@ -1,15 +1,5 @@
 <template>
   <div class="min-h-screen relative overflow-hidden">
-    <!-- Фон -->
-    <!-- <div class="absolute inset-0">
-      <img 
-        src="/images/waterproofing-bg.jpg" 
-        alt="Waterproofing Background"
-        class="w-full h-full object-cover object-center"
-      >
-      <div class="absolute inset-0 bg-black bg-opacity-40"></div>
-    </div> -->
-    
     <div class="relative z-10 min-h-screen">
       <main class="pt-16">
         <section class="py-20 px-4">
@@ -17,7 +7,7 @@
             <!-- Заголовок -->
             <div class="text-center mb-16">
               <h1 class="text-4xl md:text-6xl font-bold text-white mb-6 drop-shadow-2xl">
-                Гидроизоляция
+                Пароизоляция
               </h1>
               <p class="text-xl md:text-2xl text-gray-200 max-w-3xl mx-auto drop-shadow-xl">
                 Защита зданий от влаги и осадков современными материалами
@@ -83,7 +73,7 @@
                 
                 <div class="space-y-6">
                   <div class="bg-white bg-opacity-10 backdrop-blur-sm rounded-xl p-6 border border-white border-opacity-20">
-                    <h3 class="text-xl font-semibold text-white mb-3">Гидроизоляция фундамента</h3>
+                    <h3 class="text-xl font-semibold text-white mb-3">Пароизоляция фундамента</h3>
                     <p class="text-gray-200">
                       Защита фундамента от грунтовых вод и капиллярного подсоса. 
                       Используем современные рулонные и обмазочные материалы.
@@ -91,7 +81,7 @@
                   </div>
                   
                   <div class="bg-white bg-opacity-10 backdrop-blur-sm rounded-xl p-6 border border-white border-opacity-20">
-                    <h3 class="text-xl font-semibold text-white mb-3">Гидроизоляция кровли</h3>
+                    <h3 class="text-xl font-semibold text-white mb-3">Пароизоляция кровли</h3>
                     <p class="text-gray-200">
                       Обеспечение водонепроницаемости кровельных конструкций. 
                       Монтаж мембран и устройство водоотведения.
@@ -99,7 +89,7 @@
                   </div>
                   
                   <div class="bg-white bg-opacity-10 backdrop-blur-sm rounded-xl p-6 border border-white border-opacity-20">
-                    <h3 class="text-xl font-semibold text-white mb-3">Гидроизоляция стен</h3>
+                    <h3 class="text-xl font-semibold text-white mb-3">Пароизоляция стен</h3>
                     <p class="text-gray-200">
                       Защита стен от проникновения влаги извне. 
                       Специальные составы и технологии для долговечной защиты.
@@ -107,7 +97,7 @@
                   </div>
                   
                   <div class="bg-white bg-opacity-10 backdrop-blur-sm rounded-xl p-6 border border-white border-opacity-20">
-                    <h3 class="text-xl font-semibold text-white mb-3">Комплексная гидроизоляция</h3>
+                    <h3 class="text-xl font-semibold text-white mb-3">Комплексная пароизоляция</h3>
                     <p class="text-gray-200">
                       Полная защита здания от влаги на всех уровнях. 
                       Индивидуальный подход и качественные материалы.
@@ -199,7 +189,7 @@ const slides = ref([
     title: 'Гидроизоляция кровли'
   },
   {
-    image: '/images/waterproofing3.jpg',
+    image: '/images/waterproofing3.png',
     title: 'Обработка стен'
   },
   {
@@ -236,6 +226,6 @@ onUnmounted(() => {
 })
 
 definePageMeta({
-  layout: 'default'
+  layout: 'waterproofing'
 })
 </script>
